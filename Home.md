@@ -1,4 +1,4 @@
-This project is a read-only implementation/interpretation of the [Microsoft.ActiveDirectory.Management](https://docs.microsoft.com/en-us/dotnet/api/microsoft.activedirectory.management?view=activedirectory-management-10.0) classes.
+This project is a read-only lightweight implementation/interpretation of the [Microsoft.ActiveDirectory.Management](https://docs.microsoft.com/en-us/dotnet/api/microsoft.activedirectory.management?view=activedirectory-management-10.0) classes.
 
 This AD library is not "LDAP" and is only intended to be used with the Microsoft implementation of LDAP. This library is read-only and must be used as a reader/search tool.
 
