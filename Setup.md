@@ -1,6 +1,8 @@
-### Setup
+### How to configure install this tool
 
-Setup is very simple, include the autoloader file (ADAutoload.php) in your project and modify the ADConfig.php file.
+Setup is very simple : 
+
+First include the autoloader file (ADAutoload.php) in your project and modify the ADConfig.php file.
 
 `const DEFAULT_DN = "dc=domain,dc=extention";`
 
