@@ -14,5 +14,5 @@ Setup is very simple, include the autoloader file (ADAutoload.php) in your proje
 
 `const SAM_ACCOUNT_NAME = 'ldap_reader_samaccountname';`
 
-Just replace the default value and your good to go !
+Just replace the default value of these 6 constant and your good to go !
 
