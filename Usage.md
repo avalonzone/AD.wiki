@@ -1,0 +1,18 @@
+### Setup
+
+Setup is very simple, include the autoloader file (ADAutoload.php) in your project and modify the ADConfig.php file.
+
+`const DEFAULT_DN = "dc=domain,dc=extention";`
+
+`const PASSWORD = 'ldap_reader_password';`
+
+`const DOMAIN_NAME = 'domain.extention';`
+
+`const PRIMARY_DOMAIN_CONTROLLER = 'pdc.domain.extention';`
+
+`const DEFAULT_SEARCH_DN = "dc=domain, dc=extention";`
+
+`const SAM_ACCOUNT_NAME = 'ldap_reader_samaccountname';`
+
+Just replace the default value and your good to go !
+
